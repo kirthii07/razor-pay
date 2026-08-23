@@ -1,0 +1,31 @@
+txn_id,type,detail
+pay_100063,amount_mismatch,ledger amount drifted by 0.64
+pay_100068,amount_mismatch,ledger amount drifted by 9.51
+pay_100023,amount_mismatch,ledger amount drifted by 8.66
+pay_100056,amount_mismatch,ledger amount drifted by 1.95
+pay_100026,amount_mismatch,ledger amount drifted by 8.3
+pay_100055,amount_mismatch,ledger amount drifted by 7.84
+pay_100041,missing_in_ledger,"present in settlement, absent from ledger"
+pay_100070,missing_in_ledger,"present in settlement, absent from ledger"
+pay_100006,missing_in_ledger,"present in settlement, absent from ledger"
+pay_100064,missing_in_ledger,"present in settlement, absent from ledger"
+pay_100014,missing_in_ledger,"present in settlement, absent from ledger"
+pay_100065,missing_in_settlement,"present in ledger, absent from settlement"
+pay_100069,missing_in_settlement,"present in ledger, absent from settlement"
+pay_100017,missing_in_settlement,"present in ledger, absent from settlement"
+pay_100029,missing_in_settlement,"present in ledger, absent from settlement"
+pay_100008,missing_in_settlement,"present in ledger, absent from settlement"
+pay_100038,duplicate_in_ledger,same transaction booked twice in ledger
+pay_100016,duplicate_in_ledger,same transaction booked twice in ledger
+pay_100022,duplicate_in_ledger,same transaction booked twice in ledger
+pay_100025,duplicate_in_ledger,same transaction booked twice in ledger
+pay_100077,timing_lag,ledger date shifted by +1d
+pay_100002,timing_lag,ledger date shifted by +2d
+pay_100026,timing_lag,ledger date shifted by +1d
+pay_100001,timing_lag,ledger date shifted by +1d
+pay_100021,timing_lag,ledger date shifted by +2d
+pay_100078,fee_discrepancy,ledger fee recorded as 412.88
+pay_100076,fee_discrepancy,ledger fee recorded as 418.98
+pay_100016,fee_discrepancy,ledger fee recorded as 819.85
+pay_100030,fee_discrepancy,ledger fee recorded as 201.87
+pay_100060,fee_discrepancy,ledger fee recorded as 377.35
